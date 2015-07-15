@@ -1,1 +1,1 @@
-[[_ToC_]]
+sidebar
